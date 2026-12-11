@@ -36,7 +36,7 @@ for group, condition in age_groups.items():
 
 ```
 ### Output:
-<img width="972" height="772" alt="image" src="https://github.com/user-attachments/assets/6dff817f-eb9d-4b67-891d-d1ac41642594" />
+<img width="508" height="878" alt="image" src="https://github.com/user-attachments/assets/65528fee-9e74-452e-8fcf-d1a796c5d031" />
 
 ### Visualization:
 ```python
@@ -57,8 +57,8 @@ plt.title('Visitor Distribution Across Age Groups')
 plt.show()
 ```
 ### Output:
-<img width="508" height="878" alt="image" src="https://github.com/user-attachments/assets/65528fee-9e74-452e-8fcf-d1a796c5d031" />
 
+<img width="972" height="772" alt="image" src="https://github.com/user-attachments/assets/6dff817f-eb9d-4b67-891d-d1ac41642594" />
 
 ### Result:
 Hence Cluster and Visitor Segmentation for Navigation patterns in Python is implemented
