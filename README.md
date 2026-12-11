@@ -17,13 +17,26 @@
 ```python
 # Visitor segmentation based on characteristics
 # read the data
-/*WRITE YOUR CODE HERE
+import pandas as pd
+visitor_df=pd.read_csv('clustervisitor.csv')
+
 
 # Perform segmentation based on characteristics (e.g., age groups)
-/*WRITE YOUR CODE HERE
+
+age_groups = {
+    'Young': visitor_df['Age'] <= 30,
+    'Middle-aged': (visitor_df['Age'] > 30) & (visitor_df['Age'] <= 50),
+    'Elderly': visitor_df['Age'] > 50
+}
+
+for group, condition in age_groups.items():  
+    visitors_in_group = visitor_df[condition] 
+    print(f"Visitors in {group} age group:")
+    print(visitors_in_group)
 
 ```
 ### Output:
+<img width="972" height="772" alt="image" src="https://github.com/user-attachments/assets/6dff817f-eb9d-4b67-891d-d1ac41642594" />
 
 ### Visualization:
 ```python
@@ -44,6 +57,8 @@ plt.title('Visitor Distribution Across Age Groups')
 plt.show()
 ```
 ### Output:
+<img width="508" height="878" alt="image" src="https://github.com/user-attachments/assets/65528fee-9e74-452e-8fcf-d1a796c5d031" />
 
 
 ### Result:
+Hence Cluster and Visitor Segmentation for Navigation patterns in Python is implemented
